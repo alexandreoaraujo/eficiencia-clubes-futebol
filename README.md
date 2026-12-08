@@ -1,4 +1,4 @@
-# Eficiência econômico-esportiva dos clubes brasileiros de futebol
+# Eficiência econômico-esportiva dos clubes brasileiros de futebol da Série A entre 2021 e 2025: uma aplicação da Análise Envoltória de Dados
 
 Este repositório reúne o código e os dados utilizados no Trabalho de Conclusão de
 Curso em Ciências Econômicas da Universidade Federal do Rio Grande do Sul
